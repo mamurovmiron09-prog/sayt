@@ -1,0 +1,30 @@
+nav{
+    background-color:  #19050A;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 1920 px;
+    height: 64px;
+}
+nav .box1 {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+}
+nav P{
+    color: white;
+}
+header{
+    color: white;
+    background-color: #19050A;
+    
+}
+header h1{
+    font-size:  144px;
+
+}
+header p {
+    font-size: 18px;
+}
+
+ 
